@@ -18,6 +18,8 @@
 %   - CountSeverity: bar chart of sneezes occuring by severity
 %   - CountLocation: bar chart of sneezes occuring by location
 % - Command Line: Summary statistics
+%   - Whether outliers exist in the log data
+%   - R-sqaured, significance, and model parameters for linear regression
 %   - Total sneezes
 %   - Date where most sneezes occured (only first instance)
 %   - Weekday with most sneezes
